@@ -14,7 +14,8 @@ class Teacher(models.Model):
     subject = models.ForeignKey(
         Subject,
         on_delete=models.SET_NULL,
-        related_name="teachers"
+        related_name="teachers",
+        null=True
     )
 
     def __str__(self) -> str:
